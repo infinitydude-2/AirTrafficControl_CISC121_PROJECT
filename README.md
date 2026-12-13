@@ -4,13 +4,14 @@
 
 ## Demo Video
 
-Watch the project demonstration:[Screen Recording 2026-12-12 at 9.16.56 PM.mov](Screen%20Recording%202026-12-12%20at%209.16.56%E2%80%AFPM.mov)
-
+Watch the project demonstration: https://youtu.be/IrrrKcjyrXk
 ## Project Description
 
 Air Traffic Control is an interactive game made using Python and Pygame. The player takes the role of an air traffic controller and has to manage planes arriving at and leaving an airport. The goal is to safely land and depart as many planes as possible in three minutes while avoiding conflicts and managing fuel. The game demonstrates how sorting, searching and decision-making can be used in a simulation.
 
 ## Screenshots
+<img width="1277" height="896" alt="image" src="https://github.com/user-attachments/assets/c72ee7a5-c58d-4ba4-b7c2-098a3f121665" />
+<img width="1264" height="896" alt="image" src="https://github.com/user-attachments/assets/ecaad99a-6e9a-450e-be9f-5b339a313ded" />
 
 
 ## Features
