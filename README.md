@@ -12,9 +12,10 @@ Air Traffic Control is an interactive game made using Python and Pygame. The pla
 
 ## Screenshots
 
-<!-- Add a screenshot of the main menu here. -->
+<img width="1259" height="894" alt="image" src="https://github.com/user-attachments/assets/231a432b-a729-49b0-8012-f2b54b6975de" />
 
-<!-- Add a screenshot of the radar during gameplay here. -->
+<img width="1256" height="894" alt="image" src="https://github.com/user-attachments/assets/c90b4018-1efc-4e82-8aaa-57a0b2a7370d" />
+
 
 ## Features
 
